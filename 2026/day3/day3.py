@@ -54,7 +54,7 @@ class Solution:
 
         return ans
 
-    def getPoints(self, p):
+    def getPoints(self, p) -> List[Tuple[int]]:
         x, y = p
         points = []
         for row in range(y, self.H):
@@ -65,7 +65,7 @@ class Solution:
                     points.append((col, row))
         return points
 
-    def countRotated(self):
+    def countRotated(self) -> int:
         valid = set()
         allPoints = self.getPoints((0, 0))
         if self.map[0][0] == "#":

@@ -37,7 +37,7 @@ class Solution:
 
         return dist
 
-    def getTravelShort(self):
+    def getTravelShort(self) -> int:
         counts = Counter(self.path)
         newPath = ""
         for chr in "rvbgyo":
