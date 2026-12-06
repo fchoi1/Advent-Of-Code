@@ -32,7 +32,8 @@ func main() {
 ```
 
 ## Completed
-- []  [2025](2025) (Golang)
+- [ ] [2026](2026) (Python)
+- [ ] [2025](2025) (Golang)
 - [X] [2024](2024) (Node)
 - [X] [2023](2023) (Python)
 - [X] [2022](2022) (Python)
@@ -44,6 +45,4 @@ func main() {
 - [X] [2016](2016) (Golang)
 - [X] [2015](2015) (Node)
 
-## AOC 2024
 
-<a href="https://adventofcode.com/2024"><img src="2024/calendar.svg" width="80%" /></a>
