@@ -1,8 +1,8 @@
-from typing import List, Optional
+from typing import List, Optional, Tuple
 from collections import Counter
 
 
-class Shed:
+class Solution:
 
     def getInput(self) -> List[int]:
         inputFile = "input-test.txt" if self.useTest else "input.txt"
@@ -15,7 +15,7 @@ class Shed:
         self.ids = self.getInput()
         self.most, self.least = self.getIds()
 
-    def getIds(self) -> int:
+    def getIds(self) -> Tuple[int]:
         counts = Counter(self.ids)
         sorted_id = sorted(counts.items(), key=lambda x: x[1], reverse=True)
         top3 = sorted_id[:3]
@@ -35,7 +35,7 @@ class Shed:
 
 
 if __name__ == "__main__":
-    s = Shed(True)
+    s = Solution(True)
 
     print("Day 1 part 1:", s.getMostCommon())
     print("Day 1 part 2:", s.getLeastCommon())
